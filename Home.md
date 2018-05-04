@@ -95,3 +95,5 @@ add_action( 'after_setup_theme', function () {
 * __Sidebar Service__: Declare your sidebars in this service
 * __SVG Service__: Load SVG icons in footer, contains functions to display SVG tag
 * __Theme Service__: Load theme supports, i18n
+
+You can register all new custom services you needed!
