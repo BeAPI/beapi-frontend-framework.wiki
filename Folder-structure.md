@@ -82,3 +82,11 @@ So we can have
 * `templates/page-fullwidth.php`
 * `templates/post-iframe.php`
 * `templates/iframe.php`
+
+## languages
+The language folder contains every translation, this is mandatory to have a `{text-domain}.pot` file into this directory. The post file can be generated with [wp-cli](https://github.com/wp-cli/i18n-command) i18n command.
+Every language translated into this directory have to be like 
+* {locale}.mo
+* {locale}.po
+
+The best practise is to centralize all the translations into the `wp-content/languages/` directory allowing users to edit them without touching the theme itself with, for example, loco translate plugin.
