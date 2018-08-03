@@ -71,11 +71,11 @@ If there is shared parts, so there is two solutions
 1. put in the `components/parts/` folder directly and create a `shared` directory
 2. move it into the blocks directory on his own folder
 
-### templates
+## templates
 The `templates` directory is used for the WordPress template system.
 **Because WordPress only scan 1 folder depth, this is not possible to add a new folder into this one.**
 
-#### Naming
+### Naming
 The naming is mainly free, but it's recommended that we use the post_type first since [WordPress allow custom post types templates](https://developer.wordpress.org/themes/template-files-section/page-template-files/#creating-a-custom-page-template-for-one-specific-page) when multiple post_types are involved there is no need to specify the post_type into the filename.
 
 So we can have 
