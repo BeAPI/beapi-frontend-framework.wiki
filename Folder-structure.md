@@ -16,6 +16,7 @@ The basic structure for the theme is like this :
 │   ├── blocks
 │   ├── loops
 │   └── parts
+├── languages
 └── templates
 ```
 
