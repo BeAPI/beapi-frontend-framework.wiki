@@ -52,3 +52,21 @@ Like
 * `breadcrumb.php` containing the code for the breadcrumb and function check.
 * `related-news.php` display the last news accross all the templates
 
+### loops
+The `loops` folder contains everything that is between `while(have_posts()): the_post() ... endwhile`.
+
+#### Naming
+The name of the files have to be `{post_type}.php`, so if I want to add a template for the `event` post_type I will create a file like this `components/loops/event.php`
+
+### parts
+The `parts` folder will contain all the specific parts for our theme used for one specific post_type or context.
+
+#### Naming
+The template names into `part` is free but it's strongly recommended to create sub-folder based on context or post_type like
+* `components/parts/event/metadata.php`
+* `components/parts/event/header.php`
+* `components/parts/event/footer.php`
+
+If there is shared parts, so there is two solutions
+1. put in the `components/parts/` folder directly and create a `shared` directory
+2. move it into the blocks directory on his own folder
