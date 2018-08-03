@@ -62,10 +62,12 @@ The name of the files have to be `{post_type}.php`, so if I want to add a templa
 The `parts` folder will contain all the specific parts for our theme used for one specific post_type or context.
 
 #### Naming
-The template names into `part` is free but it's strongly recommended to create sub-folder based on context or post_type like
+The template names into `part` is free but it's strongly recommended to create sub-folder based on context or post_type like `components/parts/{post_type}/{filename}.php`
 * `components/parts/event/metadata.php`
 * `components/parts/event/header.php`
 * `components/parts/event/footer.php`
+
+
 
 If there is shared parts, so there is two solutions
 1. put in the `components/parts/` folder directly and create a `shared` directory
