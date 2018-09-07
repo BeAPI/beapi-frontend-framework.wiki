@@ -13,7 +13,8 @@ The basic structure for the theme is like this :
 │   └── searchwp
 ├── components
 │   ├── acf
-│   ├── blocks
+│   ├── blocs
+│   ├── gutenberg
 │   ├── loops
 │   └── parts
 ├── languages
@@ -43,14 +44,22 @@ The files naming for facetWP
 Into the components directory we add all the theme files we need, theses files are bits of code included into our theme with `get_template_part` function.
 
 ### acf
-The `acf`folder contains everything that can be chunked into an acf component, like flexibles and blocks.
+The `acf`folder contains everything that can be chunked into an acf component, like flexibles and blocs.
 
-### blocks
-The `blocks` folder contains generic parts of our code that we use accross our classic templates.
+### blocs
+The `blocs` folder contains generic parts of our code that we use accross our classic templates.
 Like 
 * `pagenavi.php` containing the code for displaying pagenavi with function check.
 * `breadcrumb.php` containing the code for the breadcrumb and function check.
 * `related-news.php` display the last news accross all the templates
+
+### gutenberg
+The `gutenberg` folder contains all the gutenberg blocs you want to render in PHP.
+You can add a level of folder for each block, like for ACF.
+* `/beapi-summary/summary.php`.
+* `/beapi-products/product-1-1.php`
+* `/beapi-products/product-1-4.php`
+* `/beapi-products/product-1-thumbnail.php`
 
 ### loops
 The `loops` folder contains everything that is between `while(have_posts()): the_post() ... endwhile`.
@@ -69,7 +78,7 @@ The template names into `part` is free but it's strongly recommended to create s
 
 If there is shared parts, so there is two solutions
 1. put in the `components/parts/` folder directly and create a `shared` directory
-2. move it into the blocks directory on his own folder
+2. move it into the blocs directory on his own folder
 
 ## templates
 The `templates` directory is used for the WordPress template system.
