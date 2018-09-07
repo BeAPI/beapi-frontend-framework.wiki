@@ -55,11 +55,14 @@ Like
 
 ### gutenberg
 The `gutenberg` folder contains all the gutenberg blocs you want to render in PHP.
-You can add a level of folder for each block, like for ACF.
-* `/beapi-summary/summary.php`.
-* `/beapi-products/product-1-1.php`
-* `/beapi-products/product-1-4.php`
-* `/beapi-products/product-1-thumbnail.php`
+
+#### Naming
+The template names into `gutenberg` is free but it's strongly recommended to create sub-folder based on context like `components/gutenberg/{plugin}/{filename}.php`
+
+* `components/gutenberg/beapi-summary/summary.php`.
+* `components/gutenberg/beapi-products/product-1-1.php`
+* `components/gutenberg/beapi-products/product-1-4.php`
+* `components/gutenberg/beapi-products/product-1-thumbnail.php`
 
 ### loops
 The `loops` folder contains everything that is between `while(have_posts()): the_post() ... endwhile`.
@@ -71,7 +74,7 @@ The name of the files have to be `{post_type}.php`, so if I want to add a templa
 The `parts` folder will contain all the specific parts for our theme used for one specific post_type or context.
 
 #### Naming
-The template names into `part` is free but it's strongly recommended to create sub-folder based on context or post_type like `components/parts/{post_type}/{filename}.php`
+The template names into `parts` is free but it's strongly recommended to create sub-folder based on context or post_type like `components/parts/{post_type}/{filename}.php`
 * `components/parts/event/metadata.php`
 * `components/parts/event/header.php`
 * `components/parts/event/footer.php`
