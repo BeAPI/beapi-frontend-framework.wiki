@@ -1,16 +1,16 @@
 ## File
 
-Create a new file named like your service (exemple : `template.php`) in `inc/services` folder.
+Create a new file named like your service (exemple : `my-template.php`) in `inc/services` folder.
 ```
 <?php
 
-namespace Beapi\Theme\Purch_Uas\Services;
+namespace Beapi\Theme\Theme_Name\Services;
 
-use Beapi\Theme\Purch_Uas\Service;
-use Beapi\Theme\Purch_Uas\Service_Container;
+use Beapi\Theme\Theme_Name\Service;
+use Beapi\Theme\Theme_Name\Service_Container;
 
 
-class Template implements Service {
+class My_Template implements Service {
 
 	/**
 	 * @param Service_Container $container
@@ -33,7 +33,7 @@ class Template implements Service {
 	 * @return string
 	 */
 	public function get_service_name() {
-		return 'template';
+		return 'my-template';
 	}
 
 }
@@ -47,28 +47,28 @@ Open and edit the `inc/framwork.php` file
  */
 protected static $services = [
 	// Services
-	\Beapi\Theme\Purch_Uas\Services\Theme::class,
-	\Beapi\Theme\Purch_Uas\Services\Assets::class,
-	\Beapi\Theme\Purch_Uas\Services\Assets_CSS_Async::class,
-	\Beapi\Theme\Purch_Uas\Services\Assets_JS_Async::class,
-	\Beapi\Theme\Purch_Uas\Services\SVG::class,
-	\Beapi\Theme\Purch_Uas\Services\Favicons::class,
-	\Beapi\Theme\Purch_Uas\Services\Acf::class,
-	\Beapi\Theme\Purch_Uas\Services\Sidebar::class,
-	\Beapi\Theme\Purch_Uas\Services\Menu::class,
+	\Beapi\Theme\Theme_Name\Services\Theme::class,
+	\Beapi\Theme\Theme_Name\Services\Assets::class,
+	\Beapi\Theme\Theme_Name\Services\Assets_CSS_Async::class,
+	\Beapi\Theme\Theme_Name\Services\Assets_JS_Async::class,
+	\Beapi\Theme\Theme_Name\Services\SVG::class,
+	\Beapi\Theme\Theme_Name\Services\Favicons::class,
+	\Beapi\Theme\Theme_Name\Services\Acf::class,
+	\Beapi\Theme\Theme_Name\Services\Sidebar::class,
+	\Beapi\Theme\Theme_Name\Services\Menu::class,
 
 	// Services as Tools
-	\Beapi\Theme\Purch_Uas\Tools\Body_Class::class,
-	\Beapi\Theme\Purch_Uas\Tools\Template_Parts::class,
+	\Beapi\Theme\Theme_Name\Tools\Body_Class::class,
+	\Beapi\Theme\Theme_Name\Tools\Template_Parts::class,
 
 	// Custom services
-	\Beapi\Theme\Purch_Uas\Services\Template::class,
+	\Beapi\Theme\Theme_Name\Services\Template::class,
 ];
 ```
 ## Usage 
 ```
 <?php
-$template = \Beapi\Theme\Purch_Uas\Framework::get_container()->get_service( 'template' );
+$template = \Beapi\Theme\Purch_Uas\Framework::get_container()->get_service( 'my-template' );
 $template->hello();
 ?>
 ```
