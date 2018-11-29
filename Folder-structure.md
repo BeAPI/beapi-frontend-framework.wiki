@@ -13,7 +13,7 @@ The basic structure for the theme is like this :
 │   └── searchwp
 ├── components
 │   ├── acf
-│   ├── blocs
+│   ├── blocks
 │   ├── gutenberg
 │   ├── loops
 │   └── parts
@@ -46,8 +46,8 @@ Into the components directory we add all the theme files we need, theses files a
 ### acf
 The `acf`folder contains everything that can be chunked into an acf component, like flexibles and blocs.
 
-### blocs
-The `blocs` folder contains generic parts of our code that we use accross our classic templates.
+### blocks
+The `blocks` folder contains generic parts of our code that we use accross our classic templates.
 Like 
 * `pagenavi.php` containing the code for displaying pagenavi with function check.
 * `breadcrumb.php` containing the code for the breadcrumb and function check.
