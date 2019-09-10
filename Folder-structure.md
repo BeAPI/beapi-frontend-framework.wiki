@@ -1,4 +1,3 @@
-# /!\DRAFT
 # Folders
 The folders structure is defined by the means of the content in it.
 
