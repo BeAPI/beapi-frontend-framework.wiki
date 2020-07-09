@@ -1,5 +1,6 @@
 ## Main menu with hamburger icon
-`<nav id="nav-primary" class="amenu nav-primary" aria-label="<?php _e('Main navigation');?>" role="navigation">
+```
+<nav id="nav-primary" class="amenu nav-primary" aria-label="<?php _e('Main navigation');?>" role="navigation">
 	<button class="amenu__toggle accessible-megamenu-toggle">
 		<span class="visuallyhidden">Menu</span>
 		<?php m_icon( 'menu' ); ?>
@@ -17,11 +18,12 @@ wp_nav_menu(
 );
 ?>
 </nav>
-`
+```
 
 ## Generic WordPress Menu
 
-`<nav id="nav-footer" class="amenu nav-footer" aria-label="<?php _e( 'Footer navigation' ); ?>" role="navigation">
+```
+<nav id="nav-footer" class="amenu nav-footer" aria-label="<?php _e( 'Footer navigation' ); ?>" role="navigation">
 	<?php
 	wp_nav_menu(
 		array(
@@ -34,4 +36,4 @@ wp_nav_menu(
 	);
 	?>
 </nav>
-`
+```
