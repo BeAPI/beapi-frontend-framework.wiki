@@ -1,3 +1,8 @@
+# Add script for the admin
+
+You have to create a script in the `dist/admin-editor-script.js` plugin folder.
+This will load it automatically on ADMIN side.
+
 # Add theme supports
 
 Edit the method `inc/Services/Editor.php after_theme_setup`
