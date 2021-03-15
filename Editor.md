@@ -1,6 +1,6 @@
 # Add theme supports
 
-Edit the method `inc/Services/Editor.php:60 after_theme_setup`
+Edit the method `inc/Services/Editor.php after_theme_setup`
 Example :
 ```php
 		add_theme_support( 'disable-custom-colors' );
@@ -30,7 +30,36 @@ Example :
 			]
 		);
 
-
-
-
 ```
+
+# Register pattern category
+
+Edit the file `inc/Services/Editor_Patterns.php method register_categories` and register patterns categories :
+```php
+	public function register_categories(): void {
+		 register_block_pattern_category(
+			'cover',
+			[
+				'label' => _x( 'Cover', 'Block pattern category', 'beapi-frontend-framework' ),
+			],
+		);
+	}
+```
+
+# Register pattern
+Edit the file `inc/Services/Editor_Patterns.php method register_patterns` and register patterns categories :
+```php
+	public function register_patterns(): void {
+
+		register_block_pattern(
+			'project/pattern',
+			[
+				'title'      => __( 'Group list', 'beapi-frontend-framework' ),
+				'categories' => [ 'cover' ],
+				'content'    => $this->get_pattern_content( 'src/stories/patterns/block-patterns/GroupListing/GroupListing.html' ),
+			]
+		);
+	}
+```
+
+The method will get the content of the pattern, relative to the theme folder.
