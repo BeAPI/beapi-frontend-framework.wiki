@@ -62,6 +62,7 @@ Edit the file `inc/Services/Editor_Patterns.php method register_patterns` and re
 				'title'      => __( 'Group list', 'beapi-frontend-framework' ),
 				'categories' => [ 'cover' ],
 				'content'    => $this->get_pattern_content( 'src/stories/patterns/block-patterns/GroupListing/GroupListing.html' ),
+				'blockTypes' => ['core/paragraph']
 			]
 		);
 	}
