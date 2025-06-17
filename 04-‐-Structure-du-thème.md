@@ -82,4 +82,4 @@ Ce sous-dossier est dédié aux images statiques du thème, c'est-à-dire aux re
 
 ***
 
-Accéder à [05 - Gérer les assets](https://github.com/BeAPI/beapi-frontend-framework/wiki/05-%E2%80%90-G%C3%A9rer-les-styles) ➡️ 
+Accéder à [05 - Gérer les assets](https://github.com/BeAPI/beapi-frontend-framework/wiki/05-%E2%80%90-G%C3%A9rer-les-assets) ➡️ 
