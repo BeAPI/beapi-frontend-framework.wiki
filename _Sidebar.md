@@ -3,3 +3,4 @@
 - [01 - Présentation](https://github.com/BeAPI/beapi-frontend-framework/wiki/01-%E2%80%90-Pr%C3%A9sentation)
 - [02 - Installation](https://github.com/BeAPI/beapi-frontend-framework/wiki/02-%E2%80%90-Installation)
 - [03 - Commencer à développer](https://github.com/BeAPI/beapi-frontend-framework/wiki/03-%E2%80%90-Commencer-%C3%A0-d%C3%A9velopper)
+- [04 - Structure du thème](https://github.com/BeAPI/beapi-frontend-framework/wiki/04-%E2%80%90-Structure-du-th%C3%A8me)
