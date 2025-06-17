@@ -37,3 +37,17 @@ endif;
 ### Le sous-dossier `components/parts`
 
 Ce sous-dossier contient les rendus HTML qui ne rentrent pas dans les deux premières catégories. Vous êtes libre d'organiser comme vous souhaitez ce dossier. Par défaut, il y a un dossier `common` contenant un fichier `breadcrumb.php`; ce dossier a pour principe de contenir les template part qui sont communs à plusieurs modèles de pages.
+
+## Le dossier `config`
+
+Sans rentrer dans les détails, ce dossier contient les fichiers de configuration pour le bon fonctionnement du module bundler Webpack.
+
+## Le dossier `inc`
+
+Ce dossier contient des outils, des helpers et des services dans le but de simplifier le développement.
+
+> [!NOTE]  
+> Pour plus d'information sur la gestion des dimensions d'image et l'utilisation de l'extension, veuillez vous rendre aux sections
+> - XX - Les helpers (WIP)
+> - XX - Les services (WIP)
+> - XX - Les outils (WIP)
