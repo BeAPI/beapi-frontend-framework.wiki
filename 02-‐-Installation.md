@@ -35,3 +35,5 @@ The namespace have been added to the composer.json file !
 
 > [!TIP]
 > Pour plus d'information sur l'utilisation de la commande CLI Composer, veuillez vous référer à la documentation Notion "Scaffold d’un thème ( avec le BFF )".
+
+[03 - WIP]() :arrow_right:
