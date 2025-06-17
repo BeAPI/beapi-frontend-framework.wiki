@@ -40,4 +40,4 @@ The namespace have been added to the composer.json file !
 ***
 
 
-Accéder à  [03 - WIP]() :arrow_right:
+Accéder à  [03 - Commencer à développer](https://github.com/BeAPI/beapi-frontend-framework/wiki/03-%E2%80%90-Commencer-%C3%A0-d%C3%A9velopper) :arrow_right:
