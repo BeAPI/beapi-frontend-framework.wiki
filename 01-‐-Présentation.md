@@ -16,4 +16,8 @@ BFF _(Be API Frontend Framework)_ est historiquement un framework frontend. Au f
 * Possibilité de personnaliser les blocs et leurs styles
 * Système de build optimisé
 
+
+***
+
+
 Accéder à [02 - Installation](https://github.com/BeAPI/beapi-frontend-framework/wiki/02-%E2%80%90-Installation).
