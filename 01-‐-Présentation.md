@@ -1,5 +1,8 @@
 BFF _(Be API Frontend Framework)_ est historiquement un framework frontend. Au fil du temps, c'est devenu un thème boilerplate qui permet de lancer rapidement son propre thème WordPress en utilisant des outils modernes.
 
+> [!NOTE]  
+> BFF est un thème particulièrement adapté pour les développeurs qui souhaitent créer des thèmes WordPress modernes avec une base solide et des outils de développement à jour. À contrario c'est moins adapté pour avoir un thème prêt à l'emploi.
+
 ## Architecture et Structure
 * Utilise une architecture PSR-4 pour l'autoloading des classes
 * Organisé avec une structure de dossiers claire (inc, src, components, patterns, etc.)
