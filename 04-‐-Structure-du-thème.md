@@ -47,7 +47,31 @@ Sans rentrer dans les détails, ce dossier contient les fichiers de configuratio
 Ce dossier contient des outils, des helpers et des services dans le but de simplifier le développement.
 
 > [!NOTE]  
-> Pour plus d'information sur la gestion des dimensions d'image et l'utilisation de l'extension, veuillez vous rendre aux sections
+> Pour plus d'information sur l'utilisation des services, helpers ou outils, veuillez vous rendre aux sections
 > - XX - Les helpers (WIP)
 > - XX - Les services (WIP)
 > - XX - Les outils (WIP)
+
+## Le dossier `languages`
+
+Ce dossier contient les fichiers de traductions de votre thème si vous souhaitez avoir plusieurs langues dans votre thème.
+> [!NOTE]  
+> Pour plus d'information sur la gestion des traductions, veuillez vous rendre à la section XX - Gestion des traductions (WIP)
+
+## Le dossier `patterns`
+Ce dossier contient les fichiers PHP des compositions qui apparaissent dans l'éditeur Gutenberg.
+![Pattern library in the WordPress site editor, which shows a 4-column grid of all available patterns.](https://i0.wp.com/developer.wordpress.org/files/2024/04/pattern-libary.jpg)
+
+> [!NOTE]  
+> Pour plus d'information sur la création d'une composition, veuillez vous rendre à la section XX - Création d'une composition (WIP)
+
+## Le dossier `src`
+
+Ce dossier contient toutes les resources du thème (images, typographies, feuilles de styles, scripts) qui servent le rendu graphique du projet.
+
+### Le sous-dossier `src/img/icons/`
+
+Ce sous-dossier contient d'autres sous-dossier contenant eux même des icônes SVG. À la compilation, ces icônes seront concaténés en un seul fichier SVG appelé "Sprite SVG" et qui pourront être utilisé avec le helper `<?php the_icon(); ?>`. Par défaut, nous avons un dossier `social` et `sprite` et à la compilation sera généré un fichier `social.svg` et `sprite.svg` dans le dossier `dist/icons/`
+
+> [!NOTE]  
+> Pour plus d'information sur la gestion et l'utilisation des sprites SVG, veuillez vous rendre à la section XX - Afficher des icônes (WIP)
