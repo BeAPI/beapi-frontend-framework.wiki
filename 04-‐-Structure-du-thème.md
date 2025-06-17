@@ -22,6 +22,18 @@ Ce sous-dossier contiendra le rendu HTML des blocs dynamiques développés pour 
 ### Le sous-dossier `components/loops`
 
 Ce sous-dossier contiendra le rendu HTML template parts qui se répètent à travers une boucle d'une requête WordPress _(WP Query)_.
-```php
 
+```php
+<?php
+if ( have_posts() ) :
+	while ( have_posts() ) :
+		the_post();
+		get_template_part( 'components/loops/card-post' );
+	endwhile;
+endif;
+?>
 ```
+
+### Le sous-dossier `components/parts`
+
+Ce sous-dossier contient les rendus HTML qui ne rentrent pas dans les deux premières catégories. Vous êtes libre d'organiser comme vous souhaitez ce dossier. Par défaut, il y a un dossier `common` contenant un fichier `breadcrumb.php`; ce dossier a pour principe de contenir les template part qui sont communs à plusieurs modèles de pages.
