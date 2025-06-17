@@ -75,3 +75,11 @@ Ce sous-dossier contient d'autres sous-dossier contenant eux même des icônes S
 
 > [!NOTE]  
 > Pour plus d'information sur la gestion et l'utilisation des sprites SVG, veuillez vous rendre à la section XX - Afficher des icônes (WIP)
+
+### Le sous-dossier `src/img/static/`
+
+Ce sous-dossier est dédié aux images statiques du thème, c'est-à-dire aux ressources graphiques qui ne sont pas modifiables par les utilisateurs via l'interface d'administration WordPress. Ces images font partie intégrante du design du thème et restent constantes, comme les éléments de design ou les images de fond.
+
+***
+
+Accéder à [05 - Gérer les styles](https://github.com/BeAPI/beapi-frontend-framework/wiki/05-%E2%80%90-G%C3%A9rer-les-styles) ➡️ 
