@@ -126,3 +126,8 @@ public function is_minified(): bool {
 	return ( ! defined( 'SCRIPT_DEBUG' ) || SCRIPT_DEBUG === false );
 }
 ```
+
+
+***
+
+Accéder à [06 - Style de la page de connexion](https://github.com/BeAPI/beapi-frontend-framework/wiki/06-%E2%80%90-Style-de-la-page-de-connexion) ➡️ 
