@@ -19,3 +19,9 @@ Plusieurs commandes sont à votre disposition pour développer dans le thème.
 | `yarn lint:js` | Vérifie si les fichiers JavaScript du dossier `src` sont correctement formatés à partir de règles définies dans le fichier `.eslintrc`. | |
 | `yarn lint` | Vérifie si les fichiers JavaScript et SCSS du dossier `src` sont correctement formatés. | |
 | `yarn bundle-report` | Génère un rapport de bundle afin de visualiser la taille des fichiers de sortie Webpack avec une arborescence interactive zoomable. | ![webpack bundle analyzer zoomable treemap](https://cloud.githubusercontent.com/assets/302213/20628702/93f72404-b338-11e6-92d4-9a365550a701.gif) |
+
+
+***
+
+
+Accéder à [04 - Structure du thème](https://github.com/BeAPI/beapi-frontend-framework/wiki/04-%E2%80%90-Structure-du-th%C3%A8me) ➡️ 
