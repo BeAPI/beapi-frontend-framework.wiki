@@ -103,3 +103,26 @@ public function stylesheet_uri( string $stylesheet_uri ): string {
 	return $stylesheet_uri;
 }
 ```
+
+## La constante `SCRIPT_DEBUG`
+
+Lorsque vous être en environnement de développement, assurez-vous de définir la constante PHP `SCRIPT_DEBUG` à `true` afin d'utiliser les bons fichiers CSS et JS générés par Webpack avec la commande `yarn start`.
+
+À contrario, si vous êtes en environnement de production, assurez-vous que la constante `SCRIPT_DEBUG` ne soit pas définie ou qu'elle ait la valeur à `false`.
+
+> [!NOTE]  
+> Cela est normalement déjà bien géré sur l'ensemble des projets mais si vous avez des difficultés à charger vos fichiers, le problème peut venir de là.
+
+Dans le service `/inc/Services/Assets.php`, nous avons une fonction qui fait cette vérification.
+
+```php
+/**
+ * Check if we are on minified environment.
+ *
+ * @return bool
+ * @author Nicolas JUEN
+ */
+public function is_minified(): bool {
+	return ( ! defined( 'SCRIPT_DEBUG' ) || SCRIPT_DEBUG === false );
+}
+```
