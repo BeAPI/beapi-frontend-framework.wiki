@@ -23,4 +23,4 @@ public function login_stylesheet_uri(): string {
 
 ***
 
-Accéder à [07 - Ajouter des fonts](https://github.com/BeAPI/beapi-frontend-framework/wiki/07-%E2%80%90-Ajouter-des-fonts) ➡️ 
+Accéder à [07 - Ajouter des polices](https://github.com/BeAPI/beapi-frontend-framework/wiki/07-%E2%80%90-Ajouter-des-polices) ➡️ 
