@@ -5,4 +5,5 @@
 - [03 - Commencer à développer](https://github.com/BeAPI/beapi-frontend-framework/wiki/03-%E2%80%90-Commencer-%C3%A0-d%C3%A9velopper)
 - [04 - Structure du thème](https://github.com/BeAPI/beapi-frontend-framework/wiki/04-%E2%80%90-Structure-du-th%C3%A8me)
 - [05 - Gérer les styles](https://github.com/BeAPI/beapi-frontend-framework/wiki/05-%E2%80%90-G%C3%A9rer-les-styles)
+- [06 - Style de la page de connexion](https://github.com/BeAPI/beapi-frontend-framework/wiki/06-%E2%80%90-Style-de-la-page-de-connexion)
 - [08 - Les helpers](https://github.com/BeAPI/beapi-frontend-framework/wiki/XX-%E2%80%90-Les-helpers-(WIP))
